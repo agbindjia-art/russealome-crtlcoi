@@ -1,0 +1,6 @@
+{
+  "name": "RusseÀLomé - CRTLCOI",
+  "description": "Centre Russo-Togolais de Langue, de Culture et d'Orientation Internationale à Lomé, Togo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
